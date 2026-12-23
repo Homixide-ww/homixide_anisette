@@ -1,8 +1,6 @@
-{
-  "servers": [
-    {
-      "name": "My Render Server",
-      "address": "https://anisette-v3-server-latest-a3lb.onrender.com"
-    }
-  ]
-}
+[
+  {
+    "name": "My Render Server",
+    "address": "https://onrender.com"
+  }
+]
